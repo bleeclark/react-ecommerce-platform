@@ -1,0 +1,125 @@
+@font-face {
+  font-family: Inter;
+  src: url(./fonts/Inter/static/Inter-Regular.ttf);
+}
+@font-face {
+  font-family: PoppinsBold;
+  src: url(./fonts/Poppins/Poppins-Medium.ttf);
+}
+@font-face {
+  font-family: Poppins;
+  src: url(./fonts/Poppins/Poppins-Regular.ttf);
+}
+@font-face {
+  font-family: SentaSans;
+  src: url(./fonts/SentaSans/SentaSans_Light.otf);
+}
+@font-face {
+  font-family: IRANYekanXVF;
+  src: url(./fonts/IRANYekanXVF/IRANYekanXVF.woff);
+}
+@font-face {
+  font-family: ReadexPro;
+  src: url(./fonts/ReadexPro/ReadexPro-SemiBold.woff2);
+}
+html,
+body {
+  min-height: 100%;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: PoppinsBold !important;
+  font-weight: 500;
+}
+p,
+button {
+  font-family: Poppins !important;
+}
+p, div {
+  font-weight: 300;
+}
+[dir='rtl'] * {
+  font-family: ReadexPro !important;
+}
+#__next {
+  height: 100%;
+}
+
+code {
+  padding: 0.1rem 0.4rem;
+  font-size: 90%;
+  color: #d400ff;
+  border-radius: 0.1335rem;
+}
+code:not([class*='language-']):before,
+code:not([class*='language-']):after {
+  content: '`';
+}
+code[class*='language-'] {
+  padding: 0;
+}
+.dir-rtl-cell {
+  direction: rtl !important;
+}
+.react-tel-input .form-control {
+  width: 100% !important;
+  height: 38px;
+}
+.react-tel-input .form-control:focus + .flag-dropdown {
+  border-top: 2px solid #7367f0;
+  border-left: 2px solid #7367f0;
+  border-bottom: 2px solid #7367f0;
+}
+.react-tel-input .form-control:focus {
+  border: 2px solid #7367f0;
+}
+.react-tel-input .selected-flag {
+  width: 38px;
+}
+.contact-phone-input.react-tel-input .form-control:hover {
+  border: 1px solid #cacaca;
+}
+.contact-phone-input.react-tel-input .form-control:focus {
+  border: 1px solid #7367f0;
+  box-shadow: 0 0 0 1px #7367f0;
+}
+.contact-phone-input.react-tel-input .form-control:focus + .flag-dropdown {
+  border-top: 1px solid #7367f0;
+  border-left: 1px solid #7367f0;
+  border-bottom: 1px solid #7367f0;
+}
+.rtl-container.react-tel-input .form-control {
+  padding-left: 8px !important;
+  padding-right: 50px;
+  /* direction: rtl; */
+  text-align: right;
+}
+.rtl-container.react-tel-input .flag-dropdown .selected-flag {
+  padding: 0 14px 0 0;
+  width: 40px;
+}
+.rtl-container.react-tel-input .flag-dropdown .selected-flag .arrow {
+  left: 8px;
+}
+.rtl-contact-phone-input.react-tel-input .form-control {
+  direction: rtl;
+  /* text-align: right; */
+}
+.rtl-contact-phone-input.react-tel-input .flag-dropdown .selected-flag {
+  padding: 0 14px 0 0;
+}
+.rtl-contact-phone-input.react-tel-input .flag-dropdown .selected-flag .arrow {
+  left: 8px;
+}
+.card-number-element,
+.card-expiry-element,
+.card-cvc-element {
+  border: 2px solid #4c11d9;
+  padding: 12px 10px;
+  font-size: 25px;
+  border-radius: 0;
+}
